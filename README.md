@@ -53,7 +53,7 @@ No black-box trust score. No appeals process to a central authority. The chain i
 
 **Pre-launch.** The network is not yet open. We are onboarding publishers and advertisers to a waitlist ahead of the beta.
 
-→ [Join the waitlist](https://noctads.io)
+→ [Join the waitlist](https://noctads.app)
 
 ---
 
